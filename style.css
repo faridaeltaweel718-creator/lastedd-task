@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    direction: rtl;
+    font-family: Arial, sans-serif;
+    background-color:#e8d5b0;
+}
+
+header{
+    background:#2b2118;
+    color:white;
+    height:520px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    padding:35px 60px;
+}
+
+.button{
+    background:transparent;
+    color:#e8d5b0;
+    border:1px solid #e8d5b0;
+    padding:15px 30px;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.nav-div{
+    display:flex;
+    gap:45px;
+    margin-top:18px;
+}
+
+.nav-div a{
+    text-decoration:none;
+    color:#b28a58;
+    font-size:24px;
+    transition:.3s;
+}
+
+
+p{
+    color:#e8d5b0;
+    font-size:28px;
+    letter-spacing:8px;
+    font-weight:bold;
+    margin-top:8px;
+}
+
+.title{
+    text-align:right;
+    margin-top:120px;
+}
+
+.title h1:first-child{
+    color:#efe0bf;
+    font-size:90px;
+    line-height:1;
+}
+
+.title h1:last-child{
+    color:#c67b3d;
+    font-size:90px;
+    line-height:1;
+}
+.card-one{
+       display: flex;
+  justify-content: space-between;
+border: 1px solid black;
+padding-left:10px;
+  margin: 10px;
+  flex-direction:row;
+  width: 750px;;
+  height:200px;
+margin-right:350px;
+background-color:#361600;
+}
+
+.image{
+  width:30%;
+  height: auto;
+  object-fit: cover;
+}
+.car{
+margin-top:20px;
+    font-size:large;
+color:rgb(159, 145, 145);
+
+}
+.care{
+    margin-top:10px;
+    font-size:large;
+    color:rgb(159, 145, 145);
+margin-bottom:10px;
+}
+
+
+.btn{
+    background:transparent;
+    color:#e8d5b0;
+    border:1px solid #e8d5b0;
+    padding:5px 10px;
+    font-size:22px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-right:350px;
+}
+.hh1{
+    color:#efe0bf;
+    font-size:40px;
+    line-height:1;
+display:flex;
+margin-top:-160px;
+margin-right:460px;
+}
+
+footer .logo {
+    font-size: 16px;
+    letter-spacing: 6px;
+}
+footer p {
+    font-size:small;
+    color: #6a5a48;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 900;
+    color: #e8d5b0;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+
+footer {
+    background-color: #2b2118;
+    padding: 32px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
